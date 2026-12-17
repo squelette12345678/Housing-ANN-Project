@@ -1,0 +1,43 @@
+{
+    "target": "furnishingstatus",
+    "class_names": [
+        "furnished",
+        "semi-furnished",
+        "unfurnished"
+    ],
+    "numeric_features": [
+        "price",
+        "area",
+        "bedrooms",
+        "bathrooms",
+        "stories",
+        "parking"
+    ],
+    "categorical_features": [
+        "mainroad",
+        "guestroom",
+        "basement",
+        "hotwaterheating",
+        "airconditioning",
+        "prefarea"
+    ],
+    "input_features": [
+        "price",
+        "area",
+        "bedrooms",
+        "bathrooms",
+        "stories",
+        "mainroad",
+        "guestroom",
+        "basement",
+        "hotwaterheating",
+        "airconditioning",
+        "parking",
+        "prefarea"
+    ],
+    "best_architecture": "medium",
+    "validation_loss": 1.0789648294448853,
+    "test_accuracy": 0.4268292682926829,
+    "test_f1_macro": 0.39808101281894315,
+    "random_state": 42
+}
