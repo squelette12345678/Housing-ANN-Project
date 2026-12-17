@@ -19,7 +19,7 @@ st.set_page_config(
 
 @st.cache_resource
 def load_artifacts():
-    model = tf.keras.models.load_model(MODEL_DIR / "ann_model.keras")
+    model = tf.keras.models.load_model(MODEL_DIR / "ann_model.h5")
     preprocessor = joblib.load(MODEL_DIR / "preprocessor.joblib")
     label_encoder = joblib.load(MODEL_DIR / "label_encoder.joblib")
     with open(MODEL_DIR / "model_metadata.json", "r", encoding="utf-8") as f:
